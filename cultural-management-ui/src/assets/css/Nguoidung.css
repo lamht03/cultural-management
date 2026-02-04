@@ -1,0 +1,4 @@
+.custom-table .ant-table-thead > tr > th,
+.custom-table .ant-table-tbody > tr > td {
+  border: 1px solid #aaa !important; /* Màu đen nhẹ (xám đậm) */
+}
